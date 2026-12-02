@@ -1,0 +1,24 @@
+﻿====================================
+       SYSTEM INFORMATION
+====================================
+
+COMPUTER INFORMATION
+Computer Name: Yomputer
+Current User: yomputer\devon
+
+OPERATING SYSTEM
+Operating System: Microsoft Windows 11 Home
+OS Version: 10.0.26200
+
+HARDWARE INFORMATION
+Processor: 11th Gen Intel(R) Core(TM) i5-11400F @ 2.60GHz
+Installed RAM: 15.84 GB
+
+STORAGE INFORMATION
+Drive: C:
+Total Capacity: 930.43 GB
+Available Space: 243.98 GB
+
+====================================
+       INFORMATION COMPLETE
+====================================
